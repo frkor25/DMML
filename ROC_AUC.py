@@ -1,5 +1,5 @@
 #ROC AUC
-# higher score are better, 1.0 is perfect, 0.5 is random guessing, and below 0.5 is worse than random guessing.
+# skal være høj!!!!!!
 import numpy as np
 from sklearn.metrics import roc_auc_score, roc_curve
 import matplotlib.pyplot as plt

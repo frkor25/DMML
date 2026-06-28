@@ -1,7 +1,6 @@
 # TD^2
 import numpy as np
 # lower TD^2 indicates a better clustering solution
-
 # Input values for A, B, C, D, E, F, G
 A = 1
 B = 3
